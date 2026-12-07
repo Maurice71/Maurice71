@@ -6,11 +6,11 @@ Mich interessiert vor allem, wie man Software baut, auf deren Daten man sich ver
 
 ### 🔧 Tech-Stack
 
-**Backend:** Java (17/21) · Spring Boot · Spring Data JPA · Maven · REST
-**Datenbanken:** PostgreSQL (PL/pgSQL, Trigger, Constraints, Indexing) · Flyway
-**Frontend:** Angular · TypeScript · HTML/CSS
-**Tools:** Git · GitLab · Docker · IntelliJ IDEA · Jira
-**KI:** LLM-Integration (Google Gemini API) · Claude Code
+- **Backend:** Java (17/21) · Spring Boot · Spring Data JPA · Maven · REST
+- **Datenbanken:** PostgreSQL (PL/pgSQL, Trigger, Constraints, Indexing) · Flyway
+- **Frontend:** Angular · TypeScript · HTML/CSS
+- **Tools:** Git · GitLab · Docker · IntelliJ IDEA · Jira
+- **KI:** LLM-Integration (Google Gemini API) · Claude Code
 
 ### 🚀 Projekte
 
