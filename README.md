@@ -18,5 +18,4 @@ Mich interessiert vor allem, wie man Software baut, auf deren Daten man sich ver
 - **Bitemporale Historisierung** (IHK-Abschlussprojekt) – Framework für revisionssichere Daten­historisierung direkt in PostgreSQL mit Triggern, Constraints und GiST-Indizes.
 
 ### 📫 Kontakt
-
-Offen für Junior-Stellen als Java-/Backend-Entwickler im Raum Hannover oder remote.
+[LinkedIn](https://www.linkedin.com/in/maurice-heppner) · Offen für Junior-Stellen als Java-/Backend-Entwickler im Raum Hildesheim/Hannover oder remote.
